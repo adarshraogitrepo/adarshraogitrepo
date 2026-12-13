@@ -32,17 +32,7 @@ Team project: I added the API, remediation and AI copilot.
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 🏛️ [CivicLens](https://github.com/amithgowda-m/CivicLens)
-Multi-agent analysis of municipal documents into auditable civic impact reports.
-
-Team project: I worked on agents and the frontend.
-
-`LangGraph` `Next.js` `FastAPI`
-
-</td>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🍱 [Canteen Food-Waste DB](https://github.com/adarshraogitrepo/College-Canteen-Demand-Stock-Food-Waste-Database)
 Plans food preparation and tracks waste, with a hash-chained audit trail.
@@ -52,22 +42,12 @@ Built with a teammate.
 `MySQL` `MongoDB` `FastAPI`
 
 </td>
-</tr>
-<tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### 🍎 [Smart Fruit Storage](https://github.com/adarshraogitrepo/IoT-Smart-Fruit-Storage)
 ESP32 storage monitor with fan control, a live dashboard and WhatsApp sell alerts.
 
 `ESP32` `Next.js` `Firebase` `Twilio`
-
-</td>
-<td valign="top">
-
-### 🦷 [Dental AI](https://github.com/adarshraogitrepo/dental-ai)
-Scores toothbrushing from accelerometer data and turns it into a monster-battle game.
-
-`ESP8266` `FastAPI` `React`
 
 </td>
 </tr>
